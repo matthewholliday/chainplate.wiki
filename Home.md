@@ -82,10 +82,6 @@ This pipeline:
 
 ---
 
-## 📄 Pre-release Specification
-
-You can view the **pre-release Chainplate specification** [[language spec (Pre-Release)]].
-
 ## 🛣️ Future Plans
 
 The roadmap for Chainplate includes:  
