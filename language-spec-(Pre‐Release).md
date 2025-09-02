@@ -1,5 +1,3 @@
-# Chainplate XML Specification (Pre‑release)
-
 > Status: **Experimental**. Breaking changes are likely before v1.0.  
 > Templates use **Jinja2** syntax (e.g., `{{ my_var }}`); variables with leading/trailing double underscores are **reserved** for the system.
 
