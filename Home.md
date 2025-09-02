@@ -22,7 +22,7 @@ Currently, Chainplate must be installed from source. Future releases will be ava
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/chainplate.git
+   git clone https://github.com/matthewholliday/chainplate.git
    cd chainplate
    ```
 
@@ -84,7 +84,7 @@ This pipeline:
 
 ## 📄 Pre-release Specification
 
-You can view the **pre-release Chainplate specification** [here](https://example.com/chainplate-spec).
+You can view the **pre-release Chainplate specification** [[language spec (Pre-Release)]].
 
 ## 🛣️ Future Plans
 
